@@ -2,6 +2,14 @@
 
 All notable changes to this bundle. Versions follow semantic versioning.
 
+## Unreleased
+
+- Safari: a custom element in a placeholder or in the code of a service (for
+  example a booking widget like `<vfy-booking-calender>`) stayed empty once its
+  script had defined it. WebKit does not upgrade elements that `importNode()`
+  copied out of a `<template>`; the loader now builds elements with a dash in
+  their name anew in the page. Other browsers behave as before.
+
 ## 1.1.4 (2026-11-24)
 
 - Site search: the banner is no longer indexed. Its texts were the same on
